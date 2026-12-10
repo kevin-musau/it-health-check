@@ -1,0 +1,10 @@
+{
+  "hosts": [
+    {"name": "web-01", "address": "10.0.0.5", "ports": [22, 443]},
+    {"name": "cloud-vm", "address": "203.0.113.10", "ports": [22], "check_ping": false}
+  ],
+  "http_checks": [
+    {"name": "website", "url": "http://10.0.0.5/", "expected_status": 200, "timeout": 5}
+  ],
+  "disk_paths": ["/"]
+}
