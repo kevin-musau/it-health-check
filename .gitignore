@@ -1,0 +1,16 @@
+# runtime output
+reports/
+cron.out
+*.log
+
+# real config may contain internal addresses
+config.json
+
+# never commit keys or secrets
+*.pem
+*.ppk
+.env
+
+# python
+__pycache__/
+*.pyc
